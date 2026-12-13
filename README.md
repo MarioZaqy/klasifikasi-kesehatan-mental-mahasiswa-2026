@@ -55,7 +55,6 @@ Project ini membangun dan membandingkan model klasifikasi multikelas untuk menge
 
 ## Struktur Repositori
 - `Kecerdasan_artifisial.ipynb` — Notebook lengkap Google Colab (EDA, praproses anti-leakage, pipeline, baseline, tuning 3 skenario, evaluasi & interpretasi).
-- `Proposal_v17_bersih.docx` — Proposal final (revisi v17).
-- `Laporan_Akhir_final.docx` — Laporan akhir lengkap beserta visualisasi hasil.
+- `README.md` — Ringkasan project, metodologi, dan hasil utama.
 
 > *Catatan:* Seluruh hasil pada repositori ini ditujukan untuk keperluan analisis akademik dan **tidak dimaksudkan sebagai alat diagnosis klinis**.
