@@ -1,0 +1,14 @@
+# File sementara & cache
+~$*.docx
+*.tmp
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Draf lama & folder mentahan lokal (tidak perlu di-upload ke GitHub)
+Proposal_v16_bersih.docx
+Projek Akhir Kecerdasan Artifisial.docx
+Laporan_Akhir_v1_bersih.docx
+mentahan_laporan/
